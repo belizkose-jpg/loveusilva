@@ -1,0 +1,2 @@
+Fotoğrafları bu klasöre at ve adlarını 1.jpg, 2.jpg, 3.jpg ... diye değiştir (en fazla 12).
+Şarkı: bir üst klasöre sarki.mp3 adıyla koy.

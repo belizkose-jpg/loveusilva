@@ -1,0 +1,27 @@
+.DS_Store
+# orijinal/büyük dosyalar yayına girmesin
+/Billie*
+fotolar/*
+!fotolar/*.txt
+!fotolar/1.jpg
+!fotolar/2.jpg
+!fotolar/3.jpg
+!fotolar/4.jpg
+!fotolar/5.jpg
+!fotolar/bighug.jpg
+!fotolar/disney2.jpg
+!fotolar/disney3.jpg
+!fotolar/disney4.jpg
+!fotolar/disneyland.jpg
+!fotolar/seeyousoon.jpg
+!fotolar/smile.jpg
+!fotolar/smile2.jpg
+!fotolar/smile3.jpg
+!fotolar/smile4.jpg
+!fotolar/smile5.jpg
+!fotolar/supersorry.gif
+!fotolar/supersorry.jpg
+!fotolar/takecare.jpg
+!fotolar/takecare2.jpg
+!fotolar/takecare3.jpg
+!fotolar/takecare4.jpg
